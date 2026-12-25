@@ -1,0 +1,20 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish APK and update info
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          apk="dist/parking-ev-${TAG#v}.apk"
+          echo "$(jq -r .sha256 dist/update.json)  $apk" | sha256sum -c -
+          jq -r .notes dist/update.json > notes.txt
+          gh release create "$TAG" "$apk" dist/update.json --title "停車充電 ${TAG#v}" --notes-file notes.txt --latest
