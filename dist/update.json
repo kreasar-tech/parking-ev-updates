@@ -1,0 +1,8 @@
+{
+  "versionCode": 502,
+  "versionName": "0.5.2",
+  "apkUrl": "https://github.com/kreasar-tech/parking-ev-updates/releases/download/v0.5.2/parking-ev-0.5.2.apk",
+  "sha256": "29d50ef7b3d457945eb281a2a74155b491c46859841d98edab5bf1af4736c8b1",
+  "size": 47345773,
+  "notes": "機械式分成「全機械式」與「含機械車位」，只有全機械式能排除；拿掉手動標記；可在 App 內更新"
+}
