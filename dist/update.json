@@ -1,0 +1,8 @@
+{
+  "versionCode": 505,
+  "versionName": "0.5.5",
+  "apkUrl": "https://github.com/kreasar-tech/parking-ev-updates/releases/download/v0.5.5/parking-ev-0.5.5.apk",
+  "sha256": "e078cfb573fe1dc99e63e8e3e327ea802140a9ce9dce149154b7aa481e07152c",
+  "size": 47349723,
+  "notes": "介面重新整理，清單更好讀；改成搜尋時才更新車位；排除純月租停車場；充電費率改為簡單單價；補回一般分享。"
+}
