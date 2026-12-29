@@ -1,0 +1,8 @@
+{
+  "versionCode": 800,
+  "versionName": "0.8.0",
+  "apkUrl": "https://github.com/kreasar-tech/parking-ev-updates/releases/download/v0.8.0/parking-ev-0.8.0.apk",
+  "sha256": "c6a3fabb1b1d830396acca02a3c49589e9977e1afa9e4f93f3c75af6b8e39f8d",
+  "size": 47632260,
+  "notes": "國道導航新增里程表與立體車道圖；測速提醒、車流與車速顯示；導航中顯示 10 分鐘內是否可能下雨；搜尋改版，邊打邊出現建議地點。車道圖標示「參考」時可能過時，請以現場標線為準。"
+}
