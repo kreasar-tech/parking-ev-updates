@@ -1,0 +1,8 @@
+{
+  "versionCode": 801,
+  "versionName": "0.8.1",
+  "apkUrl": "https://github.com/kreasar-tech/parking-ev-updates/releases/download/v0.8.1/parking-ev-0.8.1.apk",
+  "sha256": "52274df4f9176f364d694ba3ce6605e8bc735ce959da8fdc315c70bf20228a60",
+  "size": 47632260,
+  "notes": "導航中的下雨提示改用兩種雷達圖一起判斷，任一張有雨就顯示，漏報減少，誤報會略多一點。0.8.0 新增的國道里程表與立體車道圖也包含在內；車道圖標示「參考」時可能過時，請以現場標線為準。"
+}
