@@ -1,0 +1,8 @@
+{
+  "versionCode": 901,
+  "versionName": "0.9.1",
+  "apkUrl": "https://github.com/kreasar-tech/parking-ev-updates/releases/download/v0.9.1/parking-ev-0.9.1.apk",
+  "sha256": "d8c4b785afefbfc6570653431f0183ae9e303b49dd8a299b3bb024e2cacba473",
+  "size": 47673521,
+  "notes": "修正傳到 Tesla 失敗：改成只送座標，從分享選單選 Tesla 則送門牌地址。修正導航左下角的白色方塊。"
+}
