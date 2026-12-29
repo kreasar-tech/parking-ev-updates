@@ -1,0 +1,8 @@
+{
+  "versionCode": 900,
+  "versionName": "0.9.0",
+  "apkUrl": "https://github.com/kreasar-tech/parking-ev-updates/releases/download/v0.9.0/parking-ev-0.9.0.apk",
+  "sha256": "f4875cd4d1ec3f478c980944837d65b4404858a3cb1e7c0692a944980a3f28c0",
+  "size": 47673249,
+  "notes": "導航中隨時按「車道」，就能展開跟著車走的立體道路。國道會畫出車道數、彎度、出口與匯入道。「里程」改成獨立按鈕。"
+}
