@@ -1,0 +1,8 @@
+{
+  "versionCode": 1000,
+  "versionName": "0.10.0",
+  "apkUrl": "https://github.com/kreasar-tech/parking-ev-updates/releases/download/v0.10.0/parking-ev-0.10.0.apk",
+  "sha256": "73b89395a1c987d50cdeb84c55f41cab87a1159cb68b82ef1be9f8b0b8ee75c3",
+  "size": 47677032,
+  "notes": "新增機車模式：只用來導航，走機車路線並避開國道與快速道路，另加新北機車道測速點。導航右下角新增喇叭按鈕，可關閉所有語音。"
+}
